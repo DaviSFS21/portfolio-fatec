@@ -103,13 +103,13 @@ A solução foi uma aplicação desktop em Java com JavaFX que padronizou o flux
 
 | Habilidade | Nível alcançado | O que agregou |
 |:-|:-|:-|
+| Escrita de User Stories com DoR e DoD | 🟢 Sei fazer com autonomia | Requisitos documentados por sprint, para o time e para o cliente. |
+| Priorização de backlog | 🟡 Sei fazer com ajuda | Backlog organizado por sprint. |
+| Documentação para usuário final | 🟢 Sei fazer com autonomia | Manual que me obrigou a percorrer o produto pela ótica do professor. |
 | Java | 🟢 Sei fazer com autonomia | Escreveu controllers, DAOs e models do backend com autonomia. |
 | JavaFX | 🟡 Sei fazer com ajuda | Interface desktop que o professor rodava localmente, sem servidor. |
 | MySQL | 🟢 Sei fazer com autonomia | Modelou o cálculo de média por aluno, critério e sprint, que era o coração do produto. |
 | JDBC | 🟢 Sei fazer com autonomia | Consultas escritas à mão, o que deu leitura do custo de cada tela que eu especificava. |
-| Escrita de User Stories com DoR e DoD | 🟢 Sei fazer com autonomia | Requisitos documentados por sprint, para o time e para o cliente. |
-| Priorização de backlog | 🟡 Sei fazer com ajuda | Backlog organizado por sprint. |
-| Documentação para usuário final | 🟢 Sei fazer com autonomia | Manual que me obrigou a percorrer o produto pela ótica do professor. |
 
 ### 🧠 Soft Skills
 
@@ -144,28 +144,28 @@ A solução foi um sistema web com backend em Spring Boot, frontend em Vue.js e 
 ### 👤 Contribuições pessoais
 
 - **Meu papel.** Atuei como Product Owner, agora diante de um cliente de fora da faculdade, a Altave.
-- **Negociação de requisitos com cliente externo.** Documentei as oito User Stories do projeto com DoR, DoD e critérios de aceite, incluindo regras específicas como validação de datas de contrato, máscara de CNPJ, filtros de movimentação por empresa, funcionário e data, e regras de exportação. Diferente do semestre anterior, o cliente tinha agenda própria e tempo de resposta longo, o que exigiu renegociar escopo e prazo de entrega mais de uma vez ao longo das sprints.
-- **Decisões técnicas tomadas em função da validação pelo cliente.** Configurei o Spring com `spring.sql.init.mode=always` e `ddl-auto=create-drop` para que 228 linhas de dados realistas de empresas, funcionários, contratos e movimentações fossem carregadas a cada inicialização. O cliente abria o sistema e já tinha o que validar. A entrega final foi empacotada como `.jar` do backend, `dist` do frontend e `compose.yaml` em uma pasta única, com instalação em três comandos.
-- **Desenvolvimento do backend.** Construí a estrutura de controllers, services com interface e implementação, repositories, DTOs e entities, e os CRUDs de Movimentações, Empresas e Funcionários. Desenvolvi o módulo de Analytics com as consultas de registros diários, horas por cargo, contratos a expirar, clock-ins incompletos e funcionários por turno, além do soft delete com filtro nas queries. Olhando do sexto semestre, foi o mesmo desvio de função do 2º semestre, repetido: eu era o Product Owner e, ainda assim, construí a base do backend.
+- **Negociação de requisitos com cliente externo.** Documentei as oito User Stories do projeto com DoR, DoD e critérios de aceite, incluindo validação de datas de contrato, máscara de CNPJ, filtros de movimentação e regras de exportação. O cliente tinha agenda própria e tempo de resposta longo, o que exigiu renegociar escopo e prazo mais de uma vez.
+- **Decisões técnicas em função da validação pelo cliente.** Configurei o Spring para carregar 228 linhas de dados realistas a cada inicialização, para que o cliente abrisse o sistema e já tivesse o que validar. A entrega saiu em uma pasta única, com instalação em três comandos.
+- **Desenvolvimento do backend.** Construí a estrutura de controllers, services, repositories, DTOs e entities, os CRUDs de Movimentações, Empresas e Funcionários e o módulo de Analytics, com consultas de registros diários, horas por cargo, contratos a expirar, clock-ins incompletos e funcionários por turno. Olhando do sexto semestre, foi o mesmo desvio de função do 2º semestre, repetido: eu era o PO e, ainda assim, construí a base do backend.
 
 ### 📊 Hard Skills
 
-| Habilidade | Nível alcançado | Evidência |
+| Habilidade | Nível alcançado | O que agregou |
 |:-|:-|:-|
-| Spring Boot | 🟢 Sei fazer com autonomia | `controller/`, `service/impl/` e `repository/` do backend |
-| PostgreSQL | 🟢 Sei fazer com autonomia | `src/main/resources/data.sql` — 228 linhas de carga inicial |
-| Docker / Docker Compose | 🟢 Sei fazer com autonomia | `compose.yaml` e `Dockerfile` do backend |
-| JPA / Hibernate | 🟢 Sei fazer com autonomia | `entity/` e `repository/`, com soft delete filtrado nas queries |
-| Swagger / OpenAPI | 🟢 Sei fazer com autonomia | Dependência springdoc em `pom.xml`, endpoints anotados |
-| Vue.js | 🟡 Sei fazer com ajuda | Repositório de frontend do projeto |
-| Escrita de documentação técnica | 🟢 Sei fazer com autonomia | `docs/install/README.md` — guia com troubleshooting |
-| Gestão de produto e negociação de requisitos | 🟢 Sei fazer com autonomia | `docs/README.md` e burndowns em `docs/media/` |
+| Escrita de documentação técnica | 🟢 Sei fazer com autonomia | Guia de instalação com troubleshooting, para o cliente rodar o sistema sem nós. |
+| Gestão de produto e negociação de requisitos | 🟢 Sei fazer com autonomia | Oito User Stories com DoR, DoD e burndowns que acompanhavam o cliente. |
+| Spring Boot | 🟢 Sei fazer com autonomia | Estruturou a API em camadas, permitindo ao time trabalhar em paralelo sem colisão. |
+| PostgreSQL | 🟢 Sei fazer com autonomia | Sustentou as consultas agregadas dos dashboards e o soft delete que preservava o histórico. |
+| Docker / Docker Compose | 🟢 Sei fazer com autonomia | O cliente subiu o sistema sozinho, sem instalar PostgreSQL na máquina. |
+| JPA / Hibernate | 🟢 Sei fazer com autonomia | Soft delete filtrado nas queries e menos código repetitivo de acesso a dados. |
+| Swagger / OpenAPI | 🟢 Sei fazer com autonomia | Cliente e professores validaram os endpoints direto no navegador. |
+| Vue.js | 🟡 Sei fazer com ajuda | Telas de cadastro, filtro e dashboard; foi a camada em que atuei menos. |
 
 ### 🧠 Soft Skills
 
-- **Lidar com as consequências** (Restauração). O integrante que vinha descumprindo os critérios de permanência desde o segundo semestre continuou no grupo, agora com o desgaste visível na equipe. Fui eu, com dois colegas, que levei a decisão de aplicar o critério e desligá-lo, num grupo de nove pessoas em que a maioria era passiva e não colocava posição na mesa. Foram cerca de dez meses entre o primeiro sintoma e a decisão. Aprendi que critério que não se aplica não é critério, e que como PO a responsabilidade de puxar essa conversa era minha, não do professor nem do grupo. Isso reflete o tema Restauração, o de descobrir o que está errado e resolver: levei a decisão do desligamento em vez de seguir contornando o problema.
-- **Escutar o requisito antes de interpretar** (Prudência). Com um cliente real, percebi que eu completava as informações que faltavam com o meu próprio entendimento do negócio em vez de voltar e perguntar, o que gerou retrabalho em pontos de regra de negócio. O trabalho de produto foi elogiado pelo cliente ao fim do semestre, mas a lição que levei foi voltar ao cliente e perguntar antes de completar a lacuna: desconstruir a fala dele, daria alguns passos atrás para entender os conceitos nos termos dele e validaria mais com o professor orientador antes de transformar conversa em User Story. Isso reflete o tema Prudência, o de decidir com cuidado e antecipar obstáculos: perguntar antes de completar a lacuna evita o retrabalho que tive.
-- **Gerir dependência externa** (Adaptabilidade). O tempo de resposta do cliente foi a maior fonte de atrito do semestre e travou decisões que eu não podia tomar sozinho. Foi frustrante, e foi também a experiência mais próxima de mercado que tive até aqui: aprendi a manter frentes paralelas andando enquanto uma resposta não chegava, e a registrar por escrito o que estava bloqueado e desde quando. Isso reflete o tema Adaptabilidade, a flexibilidade diante do que muda: manter frentes paralelas andando foi minha resposta ao ritmo do cliente.
+- **Lidar com as consequências** (Restauração). O integrante que vinha descumprindo os critérios desde o segundo semestre continuou no grupo, com o desgaste visível na equipe. Eu e dois colegas levamos a decisão de aplicar o critério e desligá-lo, num grupo de nove pessoas, depois de cerca de dez meses entre o primeiro sintoma e a decisão. Dessa vez, eu tinha aprendido a lição. Não tinha condição de suportar a mesma situação por uma API inteira.
+- **Escutar o requisito antes de interpretar** (Prudência). Com um cliente real, completei as lacunas com meu próprio entendimento do negócio em vez de voltar e perguntar, o que gerou retrabalho em regras de negócio. O trabalho foi elogiado pelo cliente, mas entendi que era necessário fazer mais perguntas, tanto ao professor, para entender o método, quanto ao cliente.
+- **Gerir dependência externa** (Adaptabilidade). O tempo de resposta do cliente foi a maior fonte de atrito e travou decisões que eu não podia tomar sozinho. Aprendi a manter frentes paralelas andando enquanto uma resposta não chegava, e a registrar por escrito o que estava bloqueado e desde quando.
 
 ---
 
