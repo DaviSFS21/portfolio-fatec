@@ -1,6 +1,6 @@
 # Portfólio das APIs — Davi Soares Fernandes dos Santos
 
-<img src="https://avatars.githubusercontent.com/u/94925054?v=4" alt="Davi Soares Fernandes dos Santos" width="150" align="right">
+<img src="https://avatars.githubusercontent.com/u/94925054?v=4" alt="Davi Soares Fernandes dos Santos" width="150">
 
 ## Sobre mim
 
