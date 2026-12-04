@@ -42,8 +42,7 @@ A solução foi construída em duas etapas deliberadas. Primeiro em VisualG, par
 ### 🛠️ Tecnologias utilizadas
 
 - **VisualG 3.0** — linguagem de programação feita na língua portuguesa. Permitiu validar a lógica das operações com o grupo inteiro, incluindo quem ainda não programava. Foi nossa introdução à lógica de programação evitando uma barreira linguística.
-- **TypeScript** — escolhido justamente pela tipagem estática. Em JavaScript ou Python, nada nos obrigaria a definir a estrutura do dado que entrava em cada operação; a tipagem forçou esse pensamento desde o primeiro módulo e reduziu erro de conversão silencioso nos cálculos.
-- **TypeScript** — uma linguagem muito mais pertinente no mercado de trabalho. Após elaborar toda a lógica da aplicação, coube a nós traduzir o código desenvolvido em VisualG para TypeScript. Foi nosso primeiro contato com uma linguagem de programação profissionalmente relevante.
+- **TypeScript** — uma linguagem com tipagem estática, muito pertinente no mercado de trabalho. Após elaborar toda a lógica da aplicação, coube a nós traduzir o código desenvolvido em VisualG para TypeScript. Foi nosso primeiro contato com uma linguagem de programação profissionalmente relevante.
 - **Git e GitHub** — versionamento e organização das tarefas em backlog, primeira experiência do grupo com histórico de código compartilhado.
 
 ### 👤 Contribuições pessoais
@@ -55,19 +54,18 @@ A solução foi construída em duas etapas deliberadas. Primeiro em VisualG, par
 
 ### 📊 Hard Skills
 
-| Habilidade | Nível alcançado | Evidência |
+| Habilidade | Nível alcançado | O que agregou |
 |:-|:-|:-|
-| Lógica de programação (VisualG) | 🟢 Sei fazer com autonomia | `VisualG/calculadora_cientifica.alg` |
-| TypeScript | 🟡 Sei fazer com ajuda | `TypeScript/operacoesLogicas/conversaoDeBase.ts` |
-| Modularização de código | 🟢 Sei fazer com autonomia | `TypeScript/menu.ts` e `index.ts` encadeando `operacoesLogicas/` |
-| Git e GitHub | 🟢 Sei fazer com autonomia | Histórico e backlog do repositório do semestre |
-| Tratamento e validação de entrada | 🟢 Sei fazer com autonomia | Validação por base em `conversaoDeBase.ts`; discriminante em `funcaoSegundoGrau.ts` |
+| Lógica de programação (VisualG) | 🟢 Sei fazer com autonomia | Permitiu validar a lógica de cada operação com o grupo antes de discutir linguagem. |
+| TypeScript | 🟡 Sei fazer com ajuda | Primeiro contato com uma linguagem profissional; o módulo de conversão de bases foi escrito nela. |
+| Modularização de código | 🟢 Sei fazer com autonomia | Encadeou as operações no menu e no ponto de entrada, para que cada módulo fosse desenvolvido separadamente. |
+| Git e GitHub | 🟢 Sei fazer com autonomia | Controle de versão e backlog do grupo, com histórico compartilhado. |
+| Tratamento e validação de entrada | 🟢 Sei fazer com autonomia | Validação por base numérica e tratamento do discriminante na equação do 2º grau. |
 
 ### 🧠 Soft Skills
 
 - **Conversar com franqueza com colegas omissos.** (Responsabilidade) Por causa das demandas de fora da Fatec, alguns colegas do grupo deixavam o desenvolvimento da API de lado. Minha postura diante disso era absorver o trabalho que era omitido, ao invés de confrontar. Olhando do sexto semestre, entendo que faltava disposição da minha parte para ter uma conversa difícil.
 - **Iniciativa em terreno desconhecido** (Estudioso). Mesmo sem experiência prévia, assumi desafios complexos como modularização de código e o desenvolvimento do módulo de conversão de bases. Essa aptidão para novos desafios e a entrega deles ao final do projeto justificam essa soft skill.
-- **Organização desde o início** (Disciplina). Adotei mensagens de commit descritivas (`feat`, `fix`, `refactor`) e insisti em padronização de código já no primeiro semestre, o que tornou o histórico rastreável quando precisamos achar a origem de um bug. A unificação do `juros.ts` foi um caso concreto disso: reorganizei arquivos que já existiam para reduzir duplicação. Isso reflete o tema Disciplina, que valoriza rotina e estrutura: o padrão de commits e a unificação de arquivos deram ordem ao trabalho do grupo.
 - **Organização desde o início** (Disciplina). Desde o primeiro semestre, insisti em padronização de código, pois entendia que era o mínimo que podíamos começar a fazer para facilitar a navegação pelo código e a correção de bugs. A unificação do módulo de juros foi um caso concreto disso: reorganizei arquivos que já existiam para reduzir duplicação.
 
 > Este semestre é a linha de base da minha trajetória: o Davi que preferiu ficar no papel técnico para observar, que não sabia o que esperar de um projeto em equipe e que resolvia a falta de comprometimento dos outros trabalhando mais. Os semestres seguintes são, em boa parte, o amadurecimento desses três pontos.
