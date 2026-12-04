@@ -31,19 +31,19 @@ Atuo também com projetos freelance. O aprendizado acumulado no período da Fate
 
 ![VisualG](https://img.shields.io/badge/VisualG_3.0-6E4B9E?style=flat) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)
 
-O parceiro deste semestre foi a própria Faculdade de Tecnologia de São José dos Campos – Prof. Jessen Vidal, por meio do CADI (Centro de Aprendizagem em Desenvolvimento e Integração), atuando como cliente interno.
+O parceiro deste semestre foi a própria Faculdade de Tecnologia de São José dos Campos – Prof. Jessen Vidal, atuando como cliente interno.
 
-A demanda era uma calculadora científica capaz de resolver operações básicas e complexas que apareciam em rotinas contábeis do dia a dia, até então resolvidas em ferramentas separadas ou à mão. O desafio real do semestre, porém, era anterior ao produto: era a primeira vez que a turma organizava trabalho em equipe sob o modelo de API, com sprints, backlog e entrega periódica.
+A demanda era uma calculadora científica capaz de resolver operações básicas e complexas que apareciam em rotinas contábeis do dia a dia, até então resolvidas em ferramentas separadas ou à mão. O desafio maior seria enfrentar o primeiro projeto nos moldes da API da Fatec.
 
-A solução foi construída em duas etapas deliberadas. Primeiro em VisualG (Portugol), para que o grupo fechasse a lógica de cada operação antes de discutir sintaxe. Depois em TypeScript, na versão funcional, com menu de navegação, conversão entre bases numéricas, cálculos financeiros e equação do segundo grau.
+A solução foi construída em duas etapas deliberadas. Primeiro em VisualG, para que o grupo fechasse a lógica de cada operação antes de discutir sintaxe. Depois em TypeScript, na versão funcional, com menu de navegação, conversão entre bases numéricas, cálculos financeiros e equação do segundo grau.
 
 **Repositório:** [SQLutions-FATEC/API-1-Semestre](https://github.com/SQLutions-FATEC/API-1-Semestre)
 
 ### 🛠️ Tecnologias utilizadas
 
-- **VisualG 3.0 (Portugol)** — permitiu validar a lógica das operações com o grupo inteiro, incluindo quem ainda não programava, antes de qualquer decisão de linguagem. Foi o que manteve a discussão em cima do algoritmo e não da ferramenta.
+- **VisualG 3.0** — linguagem de programação feita na língua portuguesa. Permitiu validar a lógica das operações com o grupo inteiro, incluindo quem ainda não programava. Foi nossa introdução à lógica de programação evitando uma barreira linguística.
 - **TypeScript** — escolhido justamente pela tipagem estática. Em JavaScript ou Python, nada nos obrigaria a definir a estrutura do dado que entrava em cada operação; a tipagem forçou esse pensamento desde o primeiro módulo e reduziu erro de conversão silencioso nos cálculos.
-- **Node.js com `ts-node`** — ambiente de execução que permitia rodar o TypeScript direto, sem etapa de build, mantendo o ciclo de teste curto para um time que estava aprendendo a linguagem.
+- **TypeScript** — uma linguagem muito mais pertinente no mercado de trabalho. Após elaborar toda a lógica da aplicação, coube a nós traduzir o código desenvolvido em VisualG para TypeScript. Foi nosso primeiro contato com uma linguagem de programação profissionalmente relevante.
 - **Git e GitHub** — versionamento e organização das tarefas em backlog, primeira experiência do grupo com histórico de código compartilhado.
 
 ### 👤 Contribuições pessoais
@@ -65,9 +65,10 @@ A solução foi construída em duas etapas deliberadas. Primeiro em VisualG (Por
 
 ### 🧠 Soft Skills
 
-- **Conversar com franqueza sobre responsabilidade.** O grupo tinha dez pessoas e parte delas estava concentrada em emprego ou em outras disciplinas, deixando tarefas paradas perto do fim da sprint. Diante disso eu entregava pela pessoa em vez de levar a ausência ao grupo ou ao professor. A entrega do semestre saiu, mas o problema não foi tratado, só reabsorvido — e voltou nos dois semestres seguintes com o mesmo formato. Olhando do sexto semestre, vejo que o que faltava era a disposição para uma conversa difícil, aos 18 anos. Ver o padrão se repetir nos dois semestres seguintes me mostrou o que eu precisava desenvolver, e foi daí que nasceu a habilidade de conduzir essas conversas, exercida no 3º semestre.
-- **Iniciativa em terreno desconhecido** (Estudioso). Eu havia acabado de sair do ensino médio e escolhi deliberadamente entrar como desenvolvedor, e não em papel de gestão, para aprender ao lado de colegas mais experientes. Ainda assim, quando apareceu o módulo de conversão de bases, que era o mais exigente em lógica, me candidatei antes de saber se daria conta. A lógica que eu trazia do técnico em informática cobriu a parte algorítmica e o TypeScript eu aprendi durante a implementação. Isso reflete o tema Estudioso, o desejo de aprender pelo próprio processo, que me levou a assumir o módulo mais exigente antes de dominar a linguagem.
+- **Conversar com franqueza com colegas omissos.** (Responsabilidade) Por causa das demandas de fora da Fatec, alguns colegas do grupo deixavam o desenvolvimento da API de lado. Minha postura diante disso era absorver o trabalho que era omitido, ao invés de confrontar. Olhando do sexto semestre, entendo que faltava disposição da minha parte para ter uma conversa difícil.
+- **Iniciativa em terreno desconhecido** (Estudioso). Mesmo sem experiência prévia, assumi desafios complexos como modularização de código e o desenvolvimento do módulo de conversão de bases. Essa aptidão para novos desafios e a entrega deles ao final do projeto justificam essa soft skill.
 - **Organização desde o início** (Disciplina). Adotei mensagens de commit descritivas (`feat`, `fix`, `refactor`) e insisti em padronização de código já no primeiro semestre, o que tornou o histórico rastreável quando precisamos achar a origem de um bug. A unificação do `juros.ts` foi um caso concreto disso: reorganizei arquivos que já existiam para reduzir duplicação. Isso reflete o tema Disciplina, que valoriza rotina e estrutura: o padrão de commits e a unificação de arquivos deram ordem ao trabalho do grupo.
+- **Organização desde o início** (Disciplina). Desde o primeiro semestre, insisti em padronização de código, pois entendia que era o mínimo que podíamos começar a fazer para facilitar a navegação pelo código e a correção de bugs. A unificação do módulo de juros foi um caso concreto disso: reorganizei arquivos que já existiam para reduzir duplicação.
 
 > Este semestre é a linha de base da minha trajetória: o Davi que preferiu ficar no papel técnico para observar, que não sabia o que esperar de um projeto em equipe e que resolvia a falta de comprometimento dos outros trabalhando mais. Os semestres seguintes são, em boa parte, o amadurecimento desses três pontos.
 
