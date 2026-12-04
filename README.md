@@ -94,28 +94,28 @@ A solução foi uma aplicação desktop em Java com JavaFX que padronizou o flux
 
 ### 👤 Contribuições pessoais
 
-- **Meu papel.** Atuei como Product Owner, fazendo a ponte entre o cliente, os professores, e a equipe de desenvolvimento.
-- **Requisitos e backlog junto ao cliente.** Conduzi as sessões de dúvidas com os professores a cada sprint e documentei as respostas no repositório, incluindo regras de negócio como o professor definir o limite de pontos por grupo e a avaliação abrir após o fim da sprint com uma semana para conclusão. Escrevi as User Stories com DoR separado por camada — componentes de tela, endpoints e tabelas envolvidas — e defini o DoD de cada sprint.
-- **Atuação técnica além do papel de PO.** Fiz boa parte da infraestrutura do backend, implementei o controle de pontuação do aluno, corrigi a exportação de CSV e criei as seeds do banco. Era o time que mais precisava de apoio técnico e eu era quem tinha mais afinidade com Java. Olhando do sexto semestre, leio isso como desvio de função, não como mérito. Também respondia pela qualidade do código que entrava na main.
-- **Manual de usuário.** Foi a primeira vez que o grupo produziu documentação voltada a quem ia usar o sistema, e não a quem ia desenvolvê-lo. Escrevê-lo me obrigou a percorrer o produto inteiro pela ótica do professor.
+- **Meu papel.** Atuei como Product Owner, fazendo a ponte entre o cliente, os professores e a equipe de desenvolvimento.
+- **Requisitos e backlog junto ao cliente.** Conduzi as sessões de dúvidas com os professores a cada sprint e documentei as respostas no repositório, incluindo regras como o limite de pontos por grupo e a abertura da avaliação uma semana após o fim da sprint. Escrevi as User Stories com DoR separado por camada e defini o DoD de cada sprint.
+- **Atuação técnica além do papel de PO.** Fiz boa parte da infraestrutura do backend, o controle de pontuação do aluno, a correção da exportação de CSV e as seeds do banco. Era o time que mais precisava de apoio técnico e eu tinha mais afinidade com Java. Olhando do sexto semestre, leio isso como desvio de função, não como mérito, e também respondia pela qualidade do código que entrava na main.
+- **Manual de usuário.** Foi a primeira documentação voltada a quem ia usar o sistema, e não a quem ia desenvolvê-lo. Escrevê-lo me obrigou a percorrer o produto inteiro pela ótica do professor.
 
 ### 📊 Hard Skills
 
-| Habilidade | Nível alcançado | Evidência |
+| Habilidade | Nível alcançado | O que agregou |
 |:-|:-|:-|
-| Java | 🟢 Sei fazer com autonomia | `src/main/java/app/` — controllers, DAOs e models |
-| JavaFX | 🟡 Sei fazer com ajuda | `app/controllers/SetScoreController.java` |
-| MySQL | 🟢 Sei fazer com autonomia | `src/main/resources/assets/sql/schema.sql` e `default_dump.sql` (seeds) |
-| JDBC | 🟢 Sei fazer com autonomia | `app/helpers/DatabaseConnection.java` e as classes de `app/DAOs/` |
-| Escrita de User Stories com DoR e DoD | 🟢 Sei fazer com autonomia | Documentação de requisitos em `docs/` |
-| Priorização de backlog | 🟡 Sei fazer com ajuda | Backlog por sprint no repositório |
-| Documentação para usuário final | 🟢 Sei fazer com autonomia | `docs/guide/README.md` |
+| Java | 🟢 Sei fazer com autonomia | Escreveu controllers, DAOs e models do backend com autonomia. |
+| JavaFX | 🟡 Sei fazer com ajuda | Interface desktop que o professor rodava localmente, sem servidor. |
+| MySQL | 🟢 Sei fazer com autonomia | Modelou o cálculo de média por aluno, critério e sprint, que era o coração do produto. |
+| JDBC | 🟢 Sei fazer com autonomia | Consultas escritas à mão, o que deu leitura do custo de cada tela que eu especificava. |
+| Escrita de User Stories com DoR e DoD | 🟢 Sei fazer com autonomia | Requisitos documentados por sprint, para o time e para o cliente. |
+| Priorização de backlog | 🟡 Sei fazer com ajuda | Backlog organizado por sprint. |
+| Documentação para usuário final | 🟢 Sei fazer com autonomia | Manual que me obrigou a percorrer o produto pela ótica do professor. |
 
 ### 🧠 Soft Skills
 
-- **Critério acima da afinidade.** O integrante com mais experiência em backend passou a descumprir os critérios de permanência da equipe, faltando a reuniões e não entregando o que assumia. Eu insisti em mantê-lo, por afinidade pessoal, e o grupo passou por cima do próprio critério. O resultado foi previsível: a ausência dele recaiu sobre quem estava presente, e fui eu que assumi a lacuna técnica no backend — a mesma atuação que, olhando do sexto semestre, considero desvio do meu papel. O problema não foi resolvido neste semestre; ficou pendente até a API seguinte. Foi essa experiência que me ensinou que critério vale mais que afinidade, aprendizado que levei ao 3º semestre.
-- **Documentar para reduzir ambiguidade** (Input). Assumi como PO sem referência prática do que o papel exigia e passei as primeiras sprints perdido, sem saber se meu trabalho era documentar, priorizar, cobrar ou programar. O que me tirou disso foi o cliente ser um professor da Fatec, disponível e didático, que respondia dúvida no mesmo dia. Documentar cada resposta no repositório virou meu método de reduzir ambiguidade, e é o hábito que sustentou meu trabalho de produto nos semestres seguintes. Isso reflete o tema Input, a necessidade de coletar e guardar informação: registrar cada resposta do cliente no repositório foi a forma de reunir o que eu precisava saber.
-- **Delimitar o próprio papel** (Foco). Terminei o semestre com uma entrega sólida em requisitos, backlog e manual, mas percebendo que parte da minha energia foi para código que não era responsabilidade do PO, e não para aprofundar as regras de negócio com um cliente que respondia no mesmo dia. Dessa troca aprendi a distinguir o que é meu papel do que é só o que eu sei fazer. Isso reflete o tema Foco, que define direção e prioridades: aprendi a recentrar meu trabalho no que o papel exige.
+- **Critério acima da afinidade.** O integrante com mais experiência em backend passou a descumprir os critérios de permanência, faltando a reuniões e não entregando o que assumia. Eu insisti em mantê-lo por afinidade pessoal, e fiz o grupo passar por cima de um critério de permanência. A ausência dele recaiu sobre quem estava presente, e eu assumi a lacuna técnica no backend, que olhando do sexto semestre, foi um desvio do meu papel. O problema ficou pendente até a API seguinte, e foi essa experiência que me ensinou que critério vale mais que afinidade.
+- **Documentar para reduzir ambiguidade** (Input). Assumi como PO sem referência prática do que o papel exigia e passei as primeiras sprints perdido. O que me tirou disso foi o cliente ser um professor da Fatec, disponível e didático, que respondia dúvida rapidamente. Documentar cada resposta no repositório virou meu método de reduzir ambiguidade, e é o hábito que sustentou meu trabalho de produto nos semestres seguintes.
+- **Delimitar o próprio papel** (Foco). Terminei o semestre com uma entrega sólida em requisitos, backlog e manual, mas percebendo que boa parte da minha energia foi para código que não era responsabilidade do PO, e não para aprofundar as regras de negócio com o cliente. Dessa troca aprendi a distinguir o que é meu papel do que é só o que eu sei fazer.
 
 ---
 
