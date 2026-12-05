@@ -244,32 +244,31 @@ A solução foi o **Lunae**, um data warehouse com backend em Django e frontend 
 
 ### 👤 Contribuições pessoais
 
-- **Meu papel.** Comecei como Scrum Master e, ainda na primeira semana, passei a desenvolvedor depois que o time identificou que a demanda técnica do projeto pedia mais força nessa frente.
-- **Modelagem do data warehouse.** Construí o star schema do projeto, organizando os dados da SIATT em tabelas fato e dimensão para sustentar o papel do Lunae como fonte única de verdade entre departamentos.
-- **Pipeline de deploy on-premise.** Defini e implementei a estratégia de entrega via imagem de VM. Montei o build Packer com QEMU/KVM sobre o Ubuntu 24.04, com um script de provisionamento que instala a stack, cria usuário de serviço sem shell, publica o backend em venv e o frontend estático, configura o site do nginx e registra o Gunicorn como unidade systemd. O cloud-init assume no primeiro boot, de modo que o time de TI da SIATT apenas ativa a VM e a integra à rede interna, sem depender de mim para instalação.
-- **Automação da geração da imagem.** Levei o build para um workflow de GitHub Actions: habilita KVM no runner, compila o frontend, empacota back e front, instala Packer e QEMU, gera uma chave SSH efêmera injetada no cloud-init só para o build, converte `qcow2` para VDI e publica a imagem versionada em um bucket de object storage com link de download. O ganho real não foi conveniência, e sim reprodutibilidade: a imagem deixou de depender da minha máquina.
-- **Dimensionamento de capacidade com teste de carga.** O cliente já tinha definido os recursos da VM e meu papel foi dizer se bastavam. Medi três cenários com Locust e escrevi o parecer: com 1 vCPU, 50 usuários simultâneos respondem com p95 de 3,6 s, mas 200 usuários levam o p95 a 11 s, o que inviabiliza o uso; com 4 vCPUs, o mesmo pico volta a 4,0 s e o throughput dobra para 32,5 RPS. Recomendei manter 1 vCPU até o 12º mês e provisionar 4 antes do 13º, e documentei também o que não precisava mudar — RAM, nginx e o banco, que no pico não passou de quatro conexões ativas.
-- **Scrum Warden.** Ainda na semana como Scrum Master, formalizei os critérios de permanência da equipe em documento (sistema de pontos por sprint, limites e consequências) e construí uma aplicação própria — NestJS, React com TypeScript e PostgreSQL, containerizada com Docker — para contabilizar essas regras automaticamente, em vez de depender de planilha manual.
+- **Meu papel.** Comecei como Scrum Master e, ainda na primeira semana, passei a desenvolvedor, porque o time identificou que a demanda técnica do projeto pedia mais força nessa frente.
+- **Modelagem do data warehouse.** Construí o star schema, organizando os dados da SIATT em tabelas fato e dimensão para que o Lunae fosse a fonte única de verdade entre departamentos.
+- **Pipeline de deploy on-premise.** Defini e implementei a entrega via imagem de VM, com build Packer sobre Ubuntu 24.04 e um provisionamento que instala a stack, cria usuário de serviço sem shell, publica backend e frontend e registra o Gunicorn como unidade systemd. O time de TI da SIATT apenas ativa a VM e a integra à rede interna, sem depender de mim para instalar.
+- **Automação da geração da imagem.** Levei o build para o GitHub Actions, com KVM no runner, chave SSH efêmera só para o build e publicação da imagem versionada em object storage. O ganho real foi reprodutibilidade: a imagem deixou de depender da minha máquina.
+- **Dimensionamento de capacidade com teste de carga.** O cliente já tinha definido os recursos da VM e meu papel foi dizer se bastavam. Medi vários cenários com Locust, ferramenta para realizar teste de carga, e através dos resultados obtidos, pude trazer um parecer embasado se a infraestrutura oferecida pelo cliente era suficiente.
+- **Scrum Warden.** Ainda na semana como Scrum Master, formalizei os critérios de permanência em documento (pontos por sprint, limites e consequências) e construí uma aplicação em NestJS, React e PostgreSQL para contabilizá-los automaticamente, em vez de planilha manual.
 
 ### 📊 Hard Skills
 
-| Habilidade | Nível alcançado | Evidência |
+| Habilidade | Nível alcançado | O que agregou |
 |:-|:-|:-|
-| Django | 🟡 Sei fazer com ajuda | `API_5_SEM_BACK/api/` |
-| Modelagem dimensional (star schema) | 🟡 Sei fazer com ajuda | `api/models/` — oito dimensões `dim_*` e quatro fatos `fato_*` |
-| Packer e provisionamento de imagens | 🟢 Sei fazer com autonomia | `infra/packer/lunae.pkr.hcl` e `scripts/install.sh` |
-| Cloud-init | 🟢 Sei fazer com autonomia | `infra/packer/cloud-init/user-data.example` e `examples/` |
-| Nginx e Gunicorn em produção | 🟢 Sei fazer com autonomia | `infra/packer/files/nginx-site.conf` e `lunae-backend.service` |
-| CI/CD com GitHub Actions | 🟢 Sei fazer com autonomia | `.github/workflows/build-image.yml` |
-| Teste de carga com Locust | 🟡 Sei fazer com ajuda | `docs/deploy.md`, seção 2.2 — RPS, p50 e p95 por cenário |
-| Dimensionamento de capacidade | 🟡 Sei fazer com ajuda | `docs/deploy.md`, seção 2 — parecer de vCPUs e justificativa |
-| NestJS | 🟢 Sei fazer com autonomia | Repositório do Scrum Warden |
+| Django | 🟡 Sei fazer com ajuda | Backend da API, aprendido durante o projeto a partir de experiência em Spring Boot. |
+| Modelagem dimensional (star schema) | 🟡 Sei fazer com ajuda | Oito dimensões e quatro fatos para cruzar dados entre departamentos. |
+| Packer e provisionamento de imagens | 🟢 Sei fazer com autonomia | Imagem de VM reproduzível, sem instalação manual a cada ativação. |
+| Cloud-init | 🟢 Sei fazer com autonomia | Configuração automática de rede, banco e variáveis no primeiro boot. |
+| Nginx e Gunicorn em produção | 🟢 Sei fazer com autonomia | Django sem exposição à rede, mesmo com firewall mal configurado. |
+| CI/CD com GitHub Actions | 🟢 Sei fazer com autonomia | Geração da imagem como pipeline disparável por versão. |
+| Teste de carga com Locust | 🟡 Sei fazer com ajuda | Base do parecer de dimensionamento, com números no lugar de opinião. |
+| Dimensionamento de capacidade | 🟡 Sei fazer com ajuda | Parecer de vCPUs com justificativa medida. |
 
 ### 🧠 Soft Skills
 
-- **Pactuar regras na entrada** (Comando). Eu e os dois colegas que me acompanham desde o início do curso entramos no semestre já com critérios de permanência sérios definidos, corrigindo o que faltou no 4º semestre: pactuar regra de convivência desde o início, não depois que o problema aparece. Foi um alívio real ter uma equipe que de fato funcionava nesse aspecto, mesmo que, tecnicamente, o grupo não tenha sido tão eficiente. Isso reflete o tema Comando: propor e firmar a regra de convivência na entrada foi tomar a frente antes de o problema aparecer.
-- **Validar decisões com quem orienta** (Prudência). Levei tempo demais para validar a estratégia de deploy on-premise com o professor orientador, o que só piorou a situação — eu vinha de uma concepção limitada, habituado a deploy em VMs de nuvem, e isso tornou o problema mais difícil do que precisava ser. A lição que levei foi buscar validação bem mais cedo. Isso reflete o tema Prudência, que antecipa obstáculos antes de decidir: a lição foi trazer essa checagem para mais cedo.
-- **Pesar o custo das alternativas** (Prudência). Optei pela imagem de VM porque era o que o hypervisor da SIATT consumia direto, sem que o TI tivesse trabalho. A decisão estava certa do ponto de vista do cliente e cara do meu: achar uma imagem base que servisse, resolver a instalação dentro do build e acertar o cloud-init consumiu semanas de tentativa e erro, e o histórico de commits registra isso em commits de depuração. Olhando do sexto semestre, eu pelo menos colocaria na mesa a alternativa de um instalável autocontido antes de assumir o formato mais pesado — não porque a escolha tenha sido errada, mas porque aprendi que vale comparar o custo das alternativas antes de decidir. Isso reflete o tema Prudência: comparar as alternativas antes de assumir um formato é decidir com cuidado.
+- **Pactuar regras na entrada** (Comando). Eu e os dois colegas que me acompanham desde o início do curso entramos no semestre já com critérios de permanência definidos, corrigindo o que faltou no 4º semestre: pactuar regra de convivência desde o início, não depois que o problema aparece. Foi um alívio ter uma equipe que funcionava nesse aspecto, mesmo que, tecnicamente, o grupo não tenha sido tão eficiente.
+- **Validar decisões com quem orienta** (Prudência). Levei tempo demais para validar a estratégia de deploy on-premise com o professor orientador, o que só piorou a situação. Eu vinha de uma concepção limitada, habituado a deploy em VMs de nuvem, e isso tornou o problema mais difícil do que precisava ser. A lição foi buscar validação bem mais cedo.
+- **Pesar o custo das alternativas** (Prudência). Optei pela imagem de VM porque era o que o hypervisor da SIATT consumia direto, sem trabalho para o TI. A decisão estava certa do ponto de vista do cliente e cara para mim: achar uma imagem base que servisse e acertar o cloud-init consumiu semanas de tentativa e erro, registradas em commits de depuração. Olhando do sexto semestre, eu colocaria na mesa a alternativa de um instalável autocontido antes de assumir o formato mais pesado.
 
 ---
 
